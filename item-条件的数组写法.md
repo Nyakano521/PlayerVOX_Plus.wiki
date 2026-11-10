@@ -9,7 +9,7 @@
 | 写法 | 示例 | 含义 |
 |------|------|------|
 | 单个 ID | `"item": "minecraft:diamond"` | 仅匹配该物品 |
-| 物品标签 | `"item": "#minecraft:swords"` | 匹配该标签下所有物品 |
+| 物品标签 | `"item": "#swords"` | 匹配该标签下所有物品 |
 | **数组（多 ID）** | `"item": ["id1", "id2", "id3"]` | 匹配列表中任意一个 ID |
 
 数组使用 **OR（或）** 逻辑：当前物品等于数组里任意一项即通过。
@@ -78,9 +78,9 @@
 
 # 注意事项
 
-1. 数组内目前按精确 ID 匹配
+1. 按标签匹配
 
-   不支持在数组元素里写 `#标签`。若需要标签，请单独一条 entry，使用字符串形式的 `"item": "#..."`。
+   可以通过在数组元素里写 `#标签`来支持大多数模组的武器或道具。只需要在conditions里使用字符串形式的 `"item": "#..."`即可。
 
 2. 顺序与优先级
 
@@ -103,5 +103,13 @@
   "minecraft:diamond_sword",
   "minecraft:iron_sword",
   "minecraft:netherite_sword"
+]
+
+// 新：多个物品+标签
+"item": [
+  "minecraft:diamond_sword",
+  "minecraft:iron_sword",
+  "minecraft:netherite_sword",
+  "#sword"
 ]
 ```
