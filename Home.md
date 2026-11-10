@@ -6,4 +6,5 @@
 
 ***
 ## 新增内容
-* [draw触发器](url)
+* [draw触发器](https://github.com/Nyakano521/PlayerVOX_Plus/wiki/draw%E8%A7%A6%E5%8F%91%E5%99%A8)
+* [数组写法]()
