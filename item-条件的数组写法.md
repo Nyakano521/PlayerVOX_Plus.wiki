@@ -96,7 +96,7 @@
 "item": "minecraft:diamond_sword"
 
 // 旧：标签
-"item": "#minecraft:swords"
+"item": "#swords"
 
 // 新：多个物品
 "item": [
