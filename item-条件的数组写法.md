@@ -110,6 +110,6 @@
   "minecraft:diamond_sword",
   "minecraft:iron_sword",
   "minecraft:netherite_sword",
-  "#sword"
+  "#swords"
 ]
 ```
