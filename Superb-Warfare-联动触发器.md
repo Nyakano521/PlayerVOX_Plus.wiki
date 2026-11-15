@@ -1,5 +1,3 @@
-# Superb Warfare 联动
-
 PlayerVOX Plus 在检测到 **Superb Warfare（卓越前线）** 已加载时，会自动启用本页两个触发器。未安装 SBW 时不会报错，只是这两个触发器不会生效。
 
 ---
