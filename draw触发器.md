@@ -41,27 +41,27 @@
           "minecraft:netherite_sword"
         ]
       },
-      "sound": "my_pack:draw_sword",
+      "sound": "<pack_id>:draw_sword",
       "weight": 1,
-      "text": "subtitles.my_pack.draw_sword"
+      "text": ""
     },
     {
       "conditions": {
-        "item": "#minecraft:swords"
+        "item": "#swords"
       },
-      "sound": "my_pack:draw_any_sword",
+      "sound": "<pack_id>:draw_any_sword",
       "weight": 1
     },
     {
       "conditions": {
         "item": "minecraft:bow"
       },
-      "sound": "my_pack:draw_bow",
+      "sound": "<pack_id>:draw_bow",
       "weight": 1
     },
     {
       "conditions": {},
-      "sound": "my_pack:draw_generic",
+      "sound": "<pack_id>:draw",
       "weight": 1
     }
   ]
