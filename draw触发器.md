@@ -24,7 +24,9 @@
 |------|------|
 | `"minecraft:diamond_sword"` | 精确匹配单个物品 |
 | `"#swords"`, `"#forge:foods"` | 匹配物品标签 |
-| `["minecraft:diamond_sword", "minecraft:iron_sword"]` | 匹配多个物品（满足任意一个即可） |
+| `["minecraft:diamond_sword", "minecraft:iron_sword"]` | 匹配多个物品（满足任意一个即可） |  
+
+物品标签请按照实际游戏内道具显示的标签填写，推荐使用 [Tag Tooltips](https://modrinth.com/mod/tag-tooltips) 模组查看标签
 
 ## 示例
 ### 精准匹配单个物品
