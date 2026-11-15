@@ -23,11 +23,25 @@
 | 写法 | 含义 |
 |------|------|
 | `"minecraft:diamond_sword"` | 精确匹配单个物品 |
-| `"#minecraft:swords"` | 匹配物品标签 |
+| `"#swords"`, `"#forge:foods"` | 匹配物品标签 |
 | `["minecraft:diamond_sword", "minecraft:iron_sword"]` | 匹配多个物品（满足任意一个即可） |
 
 ## 示例
-
+### 精准匹配单个物品
+```json
+{
+  "trigger": "draw",
+  "cooldown": 30,
+  "entries": [
+    {
+      "conditions": {"item": "minecraft:bow"},
+      "sound": "<pack_id>:draw_bow",
+      "weight": 1
+    }
+  ]
+}
+```
+### 精准匹配多个物品
 ```json
 {
   "trigger": "draw",
@@ -44,7 +58,16 @@
       "sound": "<pack_id>:draw_sword",
       "weight": 1,
       "text": ""
-    },
+    }
+  ]
+}
+```
+### 按标签匹配物品
+```json
+{
+  "trigger": "draw",
+  "cooldown": 30,
+  "entries": [
     {
       "conditions": {
         "item": "#swords"
@@ -52,17 +75,24 @@
       "sound": "<pack_id>:draw_any_sword",
       "weight": 1
     },
-    {
-      "conditions": {
-        "item": "minecraft:bow"
-      },
-      "sound": "<pack_id>:draw_bow",
-      "weight": 1
-    },
-    {
-      "conditions": {},
-      "sound": "<pack_id>:draw",
-      "weight": 1
-    }
   ]
 }
+```
+### 精准匹配+标签匹配
+```json
+{
+  "trigger": "draw",
+  "cooldown": 30,
+  "entries": [
+    {
+      "conditions": {
+        "item": 
+        "minecraft:bow",
+        "#swords"
+      },
+      "sound": "<pack_id>:draw_weaponds",
+      "weight": 1
+    },
+  ]
+}
+```
